@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Global Cycles & Coffee</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        html { scroll-behavior: smooth; }
+        body { margin: 0; padding: 0; background-color: #000; color: white; font-family: 'Montserrat', sans-serif; }
+        
+        .about-section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 0 5%;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            box-sizing: border-box;
+            position: relative;
+        }
+
+        .about-section::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0, 0, 0, 0.75);
+            z-index: 1;
+        }
+
+        .content-box {
+            position: relative;
+            z-index: 2;
+            max-width: 700px;
+        }
+
+        .gold-tag {
+            color: #d4a373;
+            font-size: 0.8rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            margin: 0 0 20px 0;
+            font-weight: 700;
+            letter-spacing: 2px;
+            line-height: 1.2;
+        }
+
+        p {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            font-weight: 300;
+            color: #ccc;
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 2;
+            text-align: center;
+            color: #d4a373;
+            font-size: 0.7rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            animation: bounce 2s infinite;
+        }
+
+        .scroll-indicator span {
+            display: block;
+            width: 15px;
+            height: 15px;
+            border-bottom: 2px solid #d4a373;
+            border-right: 2px solid #d4a373;
+            transform: rotate(45deg);
+            margin: 10px auto 0;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {transform: translateX(-50%) translateY(0);}
+            40% {transform: translateX(-50%) translateY(-10px);}
+            60% {transform: translateX(-50%) translateY(-5px);}
+        }
+    </style>
+</head>
+<body>
+
+<header style="display: flex; justify-content: space-between; align-items: center; padding: 10px 5%; background: rgba(0,0,0,0.9); backdrop-filter: blur(10px); position: fixed; width: 100%; top: 0; z-index: 1000; box-sizing: border-box;"> 
+    <div class="logo-container">
+        <a href="./index.html" style="display: flex; align-items: center; text-decoration: none;">
+            <img src="./logo4.png" alt="Logo" style="height: 50px; width: auto; mix-blend-mode: screen; filter: brightness(1.2);">
+            <div style="margin-left: 10px; line-height: 1.1; display: flex; flex-direction: column;">
+                <span style="color: white; font-weight: 700; font-size: 0.9rem; letter-spacing: 1px;">GLOBAL CYCLE</span>
+                <span style="color: #d4a373; font-weight: 400; font-size: 0.7rem; letter-spacing: 2px;">& COFFEE</span>
+            </div>
+        </a>
+    </div>
+    <nav style="display: flex; gap: 15px;">
+        <a href="./about.html" style="font-size: 0.75rem; color: white; text-decoration: none;">ABOUT</a>
+        <a href="./index.html#home" style="font-size: 0.75rem; color: white; text-decoration: none;">CAFE</a>
+        <a href="./index.html#service" style="font-size: 0.75rem; color: white; text-decoration: none;">SERVICE</a>
+        <a href="./index.html#contact" style="font-size: 0.75rem; color: white; text-decoration: none;">CONTACT</a>
+    </nav>
+</header>
+
+<main>
+    <section class="about-section" style="background-image: url('./problem.png');">
+        <div class="content-box">
+            <span class="gold-tag">The Problem</span>
+            <h1>NO PLACE FOR<br>THE DRIVEN</h1>
+            <p>
+                Bicycle service centers are often located in raw, unfriendly areas where customers have nothing to do during short repairs. On the other hand, regular cafes do not allow bikes inside due to space and cleanliness concerns.
+            </p>
+        </div>
+        <div class="scroll-indicator">
+            Scroll Down
+            <span></span>
+        </div>
+    </section>
+
+    <section class="about-section" style="background-image: url('./solution.png');">
+        <div class="content-box">
+            <span class="gold-tag">The Solution</span>
+            <h1>THE THIRD PLACE</h1>
+            <p>
+                Global Cycle & Coffee is a "third place" for enthusiasts. It is a spot where your bike receives professional care while you enjoy craft coffee in a comfortable setting, without worrying about the safety of your equipment.
+            </p>
+        </div>
+        <div class="scroll-indicator">
+            Scroll Down
+            <span></span>
+        </div>
+    </section>
+
+    <section class="about-section" style="background-image: url('./customer.jpg');">
+        <div class="content-box">
+            <span class="gold-tag">The Client</span>
+            <h1>A SAFE HAVEN<br>FOR YOUR GEAR</h1>
+            <p>
+                Our client is a modern cycling enthusiast who views their bike as an essential part of their lifestyle. You value aesthetics, attention to detail, and authentic craftsmanship. You are not looking for a simple workshop, but an inspiring space.
+            </p>
+            <a class="post-meta_more" href="./index.html" style="margin-top: 30px; display: inline-block; text-decoration: none; border: 1px solid #d4a373; padding: 12px 30px; color: #d4a373; letter-spacing: 2px; font-size: 0.8rem;">BACK TO HOME</a>
+        </div>
+    </section>
+</main>
+
+<footer style="padding: 20px; text-align: center; background: #000; color: #555; font-size: 0.7rem; border-top: 1px solid #222;">
+    Copyright: Artur Ciecierski | Global Cycles & Coffee 2024
+</footer>
+
+</body>
+</html>
